@@ -1,0 +1,36 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#0F1115"/>
+  <g opacity="0.3">
+    <path d="M0 90H1600" stroke="#C4A47C"/>
+    <path d="M0 210H1600" stroke="#C4A47C"/>
+    <path d="M0 330H1600" stroke="#C4A47C"/>
+    <path d="M0 450H1600" stroke="#C4A47C"/>
+    <path d="M0 570H1600" stroke="#C4A47C"/>
+    <path d="M0 690H1600" stroke="#C4A47C"/>
+    <path d="M0 810H1600" stroke="#C4A47C"/>
+    <path d="M120 0V900" stroke="#C4A47C"/>
+    <path d="M320 0V900" stroke="#C4A47C"/>
+    <path d="M520 0V900" stroke="#C4A47C"/>
+    <path d="M720 0V900" stroke="#C4A47C"/>
+    <path d="M920 0V900" stroke="#C4A47C"/>
+    <path d="M1120 0V900" stroke="#C4A47C"/>
+    <path d="M1320 0V900" stroke="#C4A47C"/>
+    <path d="M1520 0V900" stroke="#C4A47C"/>
+  </g>
+  <g opacity="0.72">
+    <path d="M180 720C320 582 414 444 532 406C622 377 731 442 801 423C915 392 982 243 1107 228C1215 216 1331 288 1420 382" stroke="#E8E8E6" stroke-width="3"/>
+    <path d="M160 628C304 506 417 370 534 332C651 294 742 345 833 323C949 295 1016 153 1135 146C1247 139 1358 203 1444 286" stroke="#C4A47C" stroke-width="2" stroke-dasharray="10 12"/>
+    <circle cx="532" cy="406" r="10" fill="#C4A47C"/>
+    <circle cx="801" cy="423" r="10" fill="#E8E8E6"/>
+    <circle cx="1107" cy="228" r="10" fill="#C4A47C"/>
+    <circle cx="1420" cy="382" r="10" fill="#E8E8E6"/>
+  </g>
+  <g opacity="0.22" filter="url(#glow)">
+    <ellipse cx="820" cy="470" rx="420" ry="180" fill="#C4A47C"/>
+  </g>
+  <defs>
+    <filter id="glow" x="180" y="70" width="1280" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="110"/>
+    </filter>
+  </defs>
+</svg>

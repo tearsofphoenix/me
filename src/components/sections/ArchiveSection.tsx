@@ -7,10 +7,11 @@ import { ArchiveItemRow } from './ArchiveItemRow';
 
 export function ArchiveSection() {
   const [showAll, setShowAll] = useState(false);
+  const shouldShowArchiveToggle = archiveItems.length > 5;
 
   const visibleItems = useMemo(
-    () => (showAll ? archiveItems : archiveItems.slice(0, 5)),
-    [showAll],
+    () => (shouldShowArchiveToggle && !showAll ? archiveItems.slice(0, 5) : archiveItems),
+    [showAll, shouldShowArchiveToggle],
   );
 
   return (
@@ -30,11 +31,13 @@ export function ArchiveSection() {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
-          <ActionButton onClick={() => setShowAll((value) => !value)}>
-            {showAll ? 'Show Less' : 'Load Complete Archive'}
-          </ActionButton>
-        </div>
+        {shouldShowArchiveToggle ? (
+          <div className="mt-16 text-center">
+            <ActionButton onClick={() => setShowAll((value) => !value)}>
+              {showAll ? 'Show Less' : 'Load Complete Archive'}
+            </ActionButton>
+          </div>
+        ) : null}
       </div>
     </section>
   );

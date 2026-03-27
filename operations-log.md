@@ -2,7 +2,7 @@
 
 - 日期：2026-03-27
 - 执行者：Codex
-- 任务：执行当前项目的上线前检查
+- 任务：执行当前项目的上线前检查并修复全部发现问题
 
 ## 时间线
 
@@ -74,3 +74,37 @@
     - 工具：`apply_patch`
     - 参数摘要：写入 `.codex/context-scan.json`、`.codex/testing.md`、`.codex/review-report.md`、`verification.md`、`operations-log.md`
     - 输出摘要：生成本次上线前检查文档
+
+14. **修复策略分析**
+    - 工具：`mcp__sequential_thinking__sequentialthinking` / `mcp__shrimp_task_manager__plan_task` / `analyze_task` / `reflect_task`
+    - 参数摘要：基于上一轮问题生成修复方案与复检路径
+    - 输出摘要：确定修复测试、favicon、本地图片、标题层级、归档按钮与 Wrangler 本地目录脚本
+
+15. **代码修复**
+    - 工具：`apply_patch`
+    - 参数摘要：修改 `package.json`、`index.html`、`src/App.test.tsx`、`src/components/layout/SiteFooter.tsx`、`src/components/sections/ArchiveSection.tsx`、`src/components/sections/DomainsSection.tsx`、`src/data/siteContent.ts`，新增 `public/favicon.svg` 与 `src/assets/*.svg`
+    - 输出摘要：
+      - 测试与当前内容同步
+      - favicon 补齐
+      - 远程图片替换为本地 SVG
+      - 标题层级修正
+      - 归档按钮按数据量条件显示
+      - Wrangler 统一使用项目内状态目录
+
+16. **修复后验证**
+    - 工具：`exec_command` / `write_stdin`
+    - 参数摘要：重新执行 `npm run typecheck`、`npm test`、`npm run build`、`npx wrangler deploy --dry-run --outdir /tmp/wrangler-out`
+    - 输出摘要：全部通过
+
+17. **修复后浏览器复检**
+    - 工具：`chrome_devtools` 系列工具、`view_image`
+    - 参数摘要：打开本地页面、检查网络/控制台、截图、运行 Lighthouse
+    - 输出摘要：
+      - 页面正常渲染
+      - 无 404 / ORB / 控制台错误
+      - Lighthouse 100 / 100 / 100
+
+18. **修复结论留痕**
+    - 工具：`apply_patch`
+    - 参数摘要：更新 `.codex/testing.md`、`.codex/review-report.md`、`verification.md`、`operations-log.md`
+    - 输出摘要：结论更新为可上线

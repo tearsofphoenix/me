@@ -31,7 +31,7 @@ export function SiteFooter() {
           </div>
 
           <div className="lg:text-right">
-            <h4 className="mb-6 font-serif text-2xl text-text-main">Network</h4>
+            <h2 className="mb-6 font-serif text-2xl text-text-main">Network</h2>
             <ul className="space-y-3">
               {networkItems.map((item, index) => (
                 <li key={item.label}>

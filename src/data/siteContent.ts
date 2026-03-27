@@ -1,3 +1,6 @@
+import featuredImageAsset from '../assets/featured-machine.svg';
+import heroImageAsset from '../assets/hero-schematic.svg';
+import philosophyImageAsset from '../assets/philosophy-grid.svg';
 import type {
   ArchiveItem,
   DomainItem,
@@ -62,11 +65,8 @@ export const networkItems: NetworkItem[] = [
   { label: 'PGP Public Key', href: 'mailto:i@pandacat.ai' },
 ];
 
-export const heroImage =
-  'https://images.unsplash.com/photo-1633513364716-43b6dc24578b?q=80&w=2000&auto=format&fit=crop';
+export const heroImage = heroImageAsset;
 
-export const featuredImage =
-  'https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?q=80&w=1200&auto=format&fit=crop';
+export const featuredImage = featuredImageAsset;
 
-export const philosophyImage =
-  'https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop';
+export const philosophyImage = philosophyImageAsset;

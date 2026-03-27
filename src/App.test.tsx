@@ -1,5 +1,4 @@
 import { render, screen } from '@testing-library/react';
-import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import App from './App';
 
@@ -33,17 +32,15 @@ describe('App', () => {
     ).toBeInTheDocument();
 
     await screen.findByText(/online/i);
+    expect(
+      screen.getByText(/rényi entropy fingerprints of mutant subcategories/i),
+    ).toBeInTheDocument();
   });
 
-  it('expands the archive when requested', async () => {
-    const user = userEvent.setup();
-
+  it('hides the archive toggle when there are not enough entries to expand', () => {
     render(<App />);
 
-    await user.click(screen.getByRole('button', { name: /load complete archive/i }));
-
-    expect(
-      screen.getByText(/lattice quantum chromodynamics simulation/i),
-    ).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /load complete archive/i })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /show less/i })).not.toBeInTheDocument();
   });
 });

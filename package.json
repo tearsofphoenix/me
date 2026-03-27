@@ -4,10 +4,10 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview",
-    "deploy": "bun run build && wrangler deploy",
+    "dev": "export WRANGLER_LOG_PATH=.wrangler/logs WRANGLER_REGISTRY_PATH=.wrangler/registry XDG_CONFIG_HOME=.wrangler/config; vite",
+    "build": "export WRANGLER_LOG_PATH=.wrangler/logs WRANGLER_REGISTRY_PATH=.wrangler/registry XDG_CONFIG_HOME=.wrangler/config; tsc -b && vite build",
+    "preview": "export WRANGLER_LOG_PATH=.wrangler/logs WRANGLER_REGISTRY_PATH=.wrangler/registry XDG_CONFIG_HOME=.wrangler/config; vite preview",
+    "deploy": "export WRANGLER_LOG_PATH=.wrangler/logs WRANGLER_REGISTRY_PATH=.wrangler/registry XDG_CONFIG_HOME=.wrangler/config; bun run build && wrangler deploy",
     "typecheck": "tsc -b --pretty",
     "test": "vitest run"
   },

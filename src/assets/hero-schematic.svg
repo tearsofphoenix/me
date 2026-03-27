@@ -1,0 +1,40 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#0A0B0D"/>
+  <g opacity="0.28">
+    <path d="M0 120H1600" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M0 260H1600" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M0 400H1600" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M0 540H1600" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M0 680H1600" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M0 820H1600" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M140 0V1000" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M360 0V1000" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M580 0V1000" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M800 0V1000" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M1020 0V1000" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M1240 0V1000" stroke="#C4A47C" stroke-width="1"/>
+    <path d="M1460 0V1000" stroke="#C4A47C" stroke-width="1"/>
+  </g>
+  <g opacity="0.82">
+    <circle cx="800" cy="500" r="236" stroke="#E8E8E6" stroke-width="2"/>
+    <circle cx="800" cy="500" r="354" stroke="#C4A47C" stroke-width="2" stroke-dasharray="10 14"/>
+    <circle cx="800" cy="500" r="112" stroke="#C4A47C" stroke-width="2"/>
+    <path d="M800 146V854" stroke="#E8E8E6" stroke-width="1.5" stroke-dasharray="8 10"/>
+    <path d="M446 500H1154" stroke="#E8E8E6" stroke-width="1.5" stroke-dasharray="8 10"/>
+    <path d="M550 250L1050 750" stroke="#C4A47C" stroke-width="1.5" stroke-dasharray="8 12"/>
+    <path d="M1050 250L550 750" stroke="#C4A47C" stroke-width="1.5" stroke-dasharray="8 12"/>
+    <circle cx="800" cy="500" r="14" fill="#C4A47C"/>
+    <circle cx="800" cy="146" r="11" fill="#E8E8E6"/>
+    <circle cx="1154" cy="500" r="11" fill="#E8E8E6"/>
+    <circle cx="800" cy="854" r="11" fill="#E8E8E6"/>
+    <circle cx="446" cy="500" r="11" fill="#E8E8E6"/>
+  </g>
+  <g opacity="0.24" filter="url(#blur)">
+    <circle cx="800" cy="500" r="280" fill="#C4A47C"/>
+  </g>
+  <defs>
+    <filter id="blur" x="300" y="0" width="1000" height="1000" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="110"/>
+    </filter>
+  </defs>
+</svg>
