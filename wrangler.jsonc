@@ -3,6 +3,7 @@
   "name": "me",
   "compatibility_date": "2026-03-17",
   "main": "./worker/index.ts",
+  "workers_dev": false,
   "routes": [
     {
       "pattern": "i.pandacat.ai",
